@@ -1,16 +1,49 @@
-## Hi there 👋
+👋 Hi, I’m Sanjana Mutkiri
 
-<!--
-**sanjanamutkiri/sanjanamutkiri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Passionate Software Developer | 💻 Full-Stack & Java Enthusiast | 🧠 Problem Solver
 
-Here are some ideas to get you started:
+I love building impactful applications, solving real-world problems through code, and continuously learning new technologies. I believe in writing clean, scalable, and efficient code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔥 About Me
+
+🎓 Computer Science student
+
+🏆 Winner of a National-level Tech Event
+
+👩‍💻 Internship experience in Full-Stack Development & Java
+
+🌱 Currently exploring System Design, DSA & Advanced Backend
+
+🛠️ Tech Stack
+
+Languages
+
+Java
+C++
+JavaScript
+Python
+
+Frontend
+
+HTML5, CSS3
+React.js
+Tailwind CSS / Bootstrap
+
+Backend
+
+Node.js
+Ruby on Rails
+GOLang
+JDBC
+
+Databases
+
+MySQL
+MongoDB
+
+Tools & Platforms
+
+Git & GitHub
+VS Code
+NetBeans
+Postman
